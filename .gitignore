@@ -1,0 +1,31 @@
+# Ignore compiled files
+/target/
+
+# Ignore build artifacts and temporary files
+**/*.rs.bk
+**/*.swp
+**/*.tmp
+
+# Ignore node_modules if you use JS/TS frontend
+node_modules/
+
+# Ignore log files
+*.log
+
+# Ignore generated keys
+*.json
+
+# Ignore Anchor-generated local files
+.anchor/
+
+# IDE/editor files
+.vscode/
+.idea/
+*.iml
+
+# MacOS files
+.DS_Store
+
+# Cargo.lock if this is a library (not binary project)
+# Uncomment below if needed
+# Cargo.lock
